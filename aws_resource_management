@@ -1,0 +1,19 @@
+#####################################
+# Author Harsha
+# Date 4 Aug 2025
+# Description AWS RESOURCE MANAGEMENT
+# Version v1
+#####################################
+set -x  
+#aws s3 list
+echo "Print list of s3 buckets"
+aws s3 ls
+#aws ec2 instance
+echo "Print list of ec2 instance"
+aws ec2 describe-instances
+#aws lambda function
+echo "Print list of lambda functions"
+aws lambda list-functions
+#aws iam users
+echo "List iam users"
+echo "Print list of lambda functions"
