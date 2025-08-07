@@ -1,0 +1,20 @@
+ansible -i inventory all -m "shell" -a "touch devopsans"  /ansible commands
+############################  - playbook should be written in normal server, so that thepackage installation happens in the target server
+ firstplaybook.yml - file name
+---
+- name: Install and start nginix
+  hosts: all
+  become: root
+
+  tasks:
+   - name: Install nginix
+   - apt :
+      name: nginix      line 11, 12, 13 equivalent command shell: apt install nginix
+      state: present
+ - name: start ngnix
+     service:
+       name: ngnix
+       state: started
+
+
+
